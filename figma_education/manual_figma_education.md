@@ -110,7 +110,12 @@ Este documento describe, paso a paso, cómo activar la cuenta de Figma para estu
     - ahora en el chat de copilot le ponemos un buen prompt y le decimos que es lo que deseamos que nos haga y para ello antes tenemos que seleccionar en el figma desktop el area que queremos que nos replique en codigo.
 
     ![formulario y adjuntar prueba 1](./figma_18.png)
+5) generacion del codigo y uso del mcp con copilot en modo agente
 
+    - para darle la instruccion a copilot y le permitamos acceder a nuestro figma tendremos que poner al inico de mensaje esta instruccion:
+
+    ![formulario y adjuntar prueba 1](./figma_19.png)
+    
     - y listo el copilot nos generara el codigo que le pedimos en el prompt y lo hara tal cual como esta en el figma puedes pedirle que te genere pedsos o pequeños elementos o en si una pagina vista completa pero ten en cuenta que tendremos que revissar y validar que fue lo que genero.
 
 ## Conclusión
